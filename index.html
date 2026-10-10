@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NovaPS — PlayStation Rental</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+<header id="nav" data-variant="home"></header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1>Rent your PS now,<br>And Enjoy the Game!</h1>
+      <p>NovaPS is a PlayStation rental shop that offers PS4 and PS5 consoles and has a large selection of games you can play with friends.</p>
+      <div class="btns">
+        <a class="btn btn-cyan btn-lg" href="order.html">Order Now</a>
+        <button class="btn btn-outline-white btn-lg" id="howBtn" type="button">How to order</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="wrap">
+      <h2>Why choose us?</h2>
+      <div class="feat-grid">
+        <div class="feat"><span data-icon="clock" data-size="30"></span><p>Booking 24/7</p></div>
+        <div class="feat"><span data-icon="pad3" data-size="30"></span><p>A large collection of games</p></div>
+        <div class="feat"><span data-icon="bike" data-size="30"></span><p>Free Shipping</p></div>
+        <div class="feat"><span data-icon="qr" data-size="30"></span><p>Payment via QRIS</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps" id="how">
+    <div class="wrap">
+      <h2>3 Easy Step Order</h2>
+      <div class="steps-row">
+        <div class="step"><div class="num">1</div><p>Select a Unit &amp; Schedule</p></div>
+        <div class="step-arrow" data-icon="arrow" data-size="96" data-sw="0.6"></div>
+        <div class="step"><div class="num">2</div><p>Fill the Form &amp; Pay</p></div>
+        <div class="step-arrow" data-icon="arrow" data-size="96" data-sw="0.6"></div>
+        <div class="step"><div class="num">3</div><p>The PS will be delivered</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="units" id="units">
+    <div class="wrap">
+      <h2>Unit Options &amp; Prices</h2>
+      <div class="price-row">
+        <article class="price-card">
+          <div class="name">PS4</div>
+          <div class="price">RP 50.000<small>/day</small></div>
+          <ul>
+            <li><span data-icon="check" data-size="16"></span>1 PlayStation console + 2 controller</li>
+            <li><span data-icon="check" data-size="16"></span>A large collection of games</li>
+            <li><span data-icon="check" data-size="16"></span>HDMI Cable</li>
+          </ul>
+          <a class="btn btn-indigo btn-block" data-rent="PS4" href="order.html?unit=PS4">Choose &amp; Rent</a>
+        </article>
+        <article class="price-card featured">
+          <div class="name">PS5</div>
+          <div class="price">RP 200.000<small>/day</small></div>
+          <ul>
+            <li><span data-icon="check" data-size="16"></span>1 PlayStation console + 2 controller</li>
+            <li><span data-icon="check" data-size="16"></span>A large collection of games</li>
+            <li><span data-icon="check" data-size="16"></span>HDMI Cable</li>
+            <li><span data-icon="check" data-size="16"></span>Best display quality &amp; new additional features</li>
+          </ul>
+          <a class="btn btn-indigo btn-block" data-rent="PS5" href="order.html?unit=PS5">Choose &amp; Rent</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="ready">
+    <h2>Ready to play? Book Now!</h2>
+    <a class="btn btn-white" href="order.html">Order Now</a>
+  </section>
+</main>
+
+<footer id="footer"></footer>
+<script src="app.js"></script>
+</body>
+</html>

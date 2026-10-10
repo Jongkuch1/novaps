@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order Form — NovaPS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="order">
+<header id="nav" data-variant="inner"></header>
+
+<main class="page">
+  <h1 class="title">Order Form</h1>
+  <form class="form-narrow stack" id="orderForm" novalidate style="margin-top:24px">
+
+    <section class="card">
+      <h3>Customer Information</h3>
+      <div class="field"><label for="name">Full Name</label><input class="input thin" id="name" name="name" type="text" autocomplete="name"></div>
+      <div class="field"><label for="wa">Phone Number (WA)</label><input class="input thin" id="wa" name="wa" type="tel" autocomplete="tel"></div>
+      <div class="field"><label for="email">Email</label><input class="input thin" id="email" name="email" type="email" autocomplete="email"></div>
+    </section>
+
+    <section class="card">
+      <h3>Identity Verification</h3>
+      <div class="field">
+        <label>ID Card Photo</label>
+        <div class="drop" id="idDrop">
+          <span data-icon="photo" data-size="24"></span>
+          <input type="file" id="idFile" accept="image/*" aria-label="Upload ID card photo">
+        </div>
+        <span class="hint" style="font-size:12px">Clear photo of your KTP / ID card. Max 5 MB.</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Delivery Details</h3>
+      <div class="field">
+        <label for="address">Address</label>
+        <div class="addr-wrap">
+          <textarea class="textarea" id="address" name="address" rows="3"></textarea>
+          <span data-icon="map" data-size="24"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Rental Details</h3>
+      <div class="field">
+        <label>Select a Unit</label>
+        <div class="unit-opts">
+          <button type="button" class="unit-opt" data-unit="PS4" aria-pressed="false">PS 4 | Rp 50.000/day</button>
+          <button type="button" class="unit-opt" data-unit="PS5" aria-pressed="false">PS 5 | Rp 200.000/day</button>
+        </div>
+      </div>
+      <div class="field"><label for="date">Rental Date</label><input class="input" id="date" name="date" type="date"></div>
+      <div class="field"><label for="time">Delivery Time</label><input class="input" id="time" name="time" type="time" step="900"><span class="hint">Delivery hours 10:00 – 22:00</span></div>
+      <div class="field">
+        <label for="days">Rental duration</label>
+        <select class="select" id="days" name="days">
+          <option value="">-- day</option>
+          <option value="1">1 day</option><option value="2">2 days</option><option value="3">3 days</option>
+          <option value="4">4 days</option><option value="5">5 days</option><option value="6">6 days</option><option value="7">7 days</option>
+        </select>
+        <span class="hint">Max. 7 days</span>
+      </div>
+      <div class="field"><label for="notes">Additional Notes</label><textarea class="textarea" id="notes" name="notes"></textarea></div>
+      <p id="liveTotal" class="poppins" style="font-weight:700;margin-top:12px"></p>
+    </section>
+
+    <div class="actions" style="margin-top:4px">
+      <a class="btn btn-dark-outline" id="cancelBtn" href="index.html">Cancel</a>
+      <button class="btn btn-indigo" type="submit">Proceed to payment</button>
+    </div>
+  </form>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

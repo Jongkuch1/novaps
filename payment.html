@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payment Confirmation — NovaPS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="payment">
+<header id="nav" data-variant="inner"></header>
+
+<main class="page">
+  <h1 class="title">Payment Confirmation</h1>
+
+  <div class="pay-grid" style="margin-top:24px">
+    <section class="card">
+      <h3 class="center">Scan Qris</h3>
+      <div class="qris-box" id="qrisBox">
+        <img src="assets/qris.png" alt="QRIS payment code">
+        <div class="qris-ph"><b>QRIS image goes here</b><br><br>Save the QRIS code from the Figma file as <code>assets/qris.png</code> and it will appear.</div>
+      </div>
+      <div class="pay-total" id="payTotal">Rp 0</div>
+      <p class="pay-desc">Open your e-wallet or banking app, scan the code, and then pay the total amount.</p>
+      <div class="field">
+        <label>Proof of Payment</label>
+        <div class="drop" id="proofDrop">
+          <span data-icon="photo" data-size="24"></span>
+          <input type="file" id="proofFile" accept="image/*" aria-label="Upload proof of payment">
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Order Summary</h3>
+      <div class="summary">
+        <div class="row"><span>Customer</span><span id="sumName"></span></div>
+        <div class="row"><span>Unit</span><span id="sumUnit"></span></div>
+        <div class="row"><span>Date</span><span id="sumDate"></span></div>
+        <div class="row"><span>Delivery Time</span><span id="sumTime"></span></div>
+        <div class="row"><span>Duration</span><span id="sumDays"></span></div>
+        <div class="row"><span>Address</span><span id="sumAddr"></span></div>
+        <div class="row total"><span>Total</span><span id="sumTotal"></span></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="pay-actions">
+    <a class="btn btn-dark-outline" id="backBtn" href="order.html">Back</a>
+    <button class="btn btn-indigo" id="sendBtn" type="button">Send an order</button>
+  </div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

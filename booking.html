@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Booking Status — NovaPS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="booking">
+<header id="nav" data-variant="inner"></header>
+
+<main class="page" style="padding-top:46px">
+  <h1 class="title">Booking Status</h1>
+
+  <div class="bk-list" id="bkList" hidden></div>
+
+  <div class="empty" id="bkEmpty" hidden>
+    <p>You haven't ordered anything yet</p>
+    <a class="btn btn-indigo btn-lg" href="order.html" style="background:#fff;color:var(--indigo);border-color:var(--indigo)">Order Now</a>
+  </div>
+
+  <p class="demo-note" id="demoNote" hidden>Demo mode: statuses are normally updated by an admin. <button type="button" id="advance">Advance all statuses</button></p>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign Up — NovaPS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="signup">
+<header id="nav" data-variant="signup"></header>
+
+<main class="auth-wrap">
+  <form class="card auth-card" id="signupForm" novalidate>
+    <h1>Sign up</h1>
+    <p class="sub">Create your new account</p>
+    <div class="field">
+      <label for="name">Full Name</label>
+      <input class="input auth" id="name" name="name" type="text" autocomplete="name">
+    </div>
+    <div class="field">
+      <label for="wa">Phone Number (WA)</label>
+      <input class="input auth" id="wa" name="wa" type="tel" autocomplete="tel">
+    </div>
+    <div class="field">
+      <label for="email">Email</label>
+      <input class="input auth" id="email" name="email" type="email" autocomplete="email">
+    </div>
+    <div class="field">
+      <label for="password">Password</label>
+      <input class="input auth" id="password" name="password" type="password" autocomplete="new-password">
+      <span class="hint">Must have 8 characters &amp; number.</span>
+    </div>
+    <div class="field">
+      <label for="confirm">Confirm Password</label>
+      <input class="input auth" id="confirm" name="confirm" type="password" autocomplete="new-password">
+    </div>
+    <button class="btn btn-indigo btn-block" type="submit">Sign Up</button>
+    <p class="auth-foot">Already have account? <a id="toLogin" href="login.html">Login</a></p>
+  </form>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

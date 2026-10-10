@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login — NovaPS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="login">
+<header id="nav" data-variant="login"></header>
+
+<main class="auth-wrap">
+  <form class="card auth-card" id="loginForm" novalidate>
+    <h1>Login</h1>
+    <p class="sub">Log in to rent and track your order status</p>
+    <div class="form-err" id="formErr" role="alert"></div>
+    <div class="field">
+      <label for="email">Email</label>
+      <input class="input auth" id="email" name="email" type="email" autocomplete="email">
+    </div>
+    <div class="field">
+      <label for="password">Password</label>
+      <input class="input auth" id="password" name="password" type="password" autocomplete="current-password">
+    </div>
+    <button class="btn btn-indigo btn-block" type="submit">Login</button>
+    <p class="auth-foot">Doesn’t have account? <a id="toSignup" href="signup.html">Sign Up</a></p>
+  </form>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
